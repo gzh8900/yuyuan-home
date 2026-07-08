@@ -1,0 +1,16 @@
+﻿# Python
+.venv/
+*.pyc
+__pycache__/
+*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Database
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/

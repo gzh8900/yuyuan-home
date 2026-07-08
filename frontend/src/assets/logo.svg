@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a6e3c"/>
+      <stop offset="50%" stop-color="#b8975a"/>
+      <stop offset="100%" stop-color="#d4b87a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 抽象标志：山形屋檐 + 菱形金钥 -->
+  <g transform="translate(10, 6)">
+    <!-- 外轮廓：对称山峰/屋顶 -->
+    <path d="M24 0L48 28H42L24 10L6 28H0L24 0Z" fill="url(#g)"/>
+    <!-- 负形内部轮廓 -->
+    <path d="M24 5L43 24H39L24 9L9 24H5L24 5Z" fill="#fff"/>
+    <!-- 水平横梁 -->
+    <rect x="5" y="24" width="38" height="2" fill="url(#g)"/>
+    <!-- 菱形金钥 -->
+    <rect x="22" y="14" width="4" height="4" fill="url(#g)" transform="rotate(45 24 16)"/>
+  </g>
+
+  <!-- 分隔竖线 -->
+  <rect x="76" y="18" width="1" height="24" fill="#ccc" opacity="0.5"/>
+
+  <!-- 品牌中文字 -->
+  <text x="92" y="32" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif"
+        font-size="20" font-weight="700" fill="#1a1a1a" letter-spacing="5">御源家居</text>
+
+  <!-- 金色装饰线 -->
+  <rect x="92" y="36" width="40" height="1.5" fill="url(#g)"/>
+
+  <!-- 英文副标 -->
+  <text x="92" y="49" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif"
+        font-size="9" font-weight="400" fill="#999" letter-spacing="4">YUYUAN FURNITURE</text>
+</svg>
